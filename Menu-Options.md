@@ -2,7 +2,7 @@
 ###Axis
 The Colored Wool in the top right of the menu represents the x, y and z axis. These options do nothing by themselves but change how other options behave. For example, the Placement option will move the entire armor stand in a direction based on the chosen axis.
 
-A secret trick for cool people that you can crouch and use the mouse scroll wheel to change Axis without opening the chest GUI! Please don't tell anyone unless you think that they are cool.
+A secret trick for cool people is that you can crouch and use the mouse scroll wheel to change Axis without opening the chest GUI! Please don't tell anyone unless you think that they are cool.
 
 Affects body part Position and armor stand Placement modes.
 
