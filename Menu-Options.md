@@ -9,6 +9,11 @@ The Coarse Dirt and Sandstone icons represent Coarse and Fine adjustment. These 
 
 Affects body part Position, Placement and Rotation modes.
 
+###Save Slots
+The numbered Flower icons represent Save Slot modes. These slots are used with the Copy mode to store information about the armor stand and the Paste mode to paste that information to another armor stand. There are 4 Save slots available from the menu. Additional slots 5-9 can only be accessed via command. "/ase slot #"
+
+Affects Copy and Paste modes.
+
 ##Modes
 ###Rotate
 The Compass icon represents the Rotate mode. Left clicking an armor stand with this mode will rotate the entire armor stand clockwise. Right clicking will rotate the armor stand counter-clockwise.
@@ -40,4 +45,19 @@ The Chest icon represents the Equipment mode. Clicking the armor stand with the 
 This enables the user to place things in slots that are not normally possible such as a diamond block on the head slot or a pumpkin or player head in either hand slot.
 
 ###Show Arms
-The Stick icon on the right side of the menu (not to be confused with the stick icons near the leather armor!) represents the Show Arms mode. Clicking the armor stand with the edit tool with this mode selected.
+The Stick icon on the right side of the menu (not to be confused with the stick icons near the leather armor!) represents the Show Arms mode. Clicking the armor stand with the edit tool with this mode selected will toggle the armor stand's arms on or off.
+
+###Visibility
+The Potion icon represents the Visibility mode. Clicking the armor stand with the edit tool with this mode selected will toggle the armor stand's visibility visible or invisible.
+
+###Gravity
+The Sand icon represents the Gravity mode. Clicking the armor stand with the edit tool with this mode selected will toggle the whether the armor stand will fall or not.
+
+###BasePlate
+The Stone Slab icon represents the BasePlate mode. Clicking the armor stand with the edit tool with this mode selected will toggle whether the armor stand will have a baseplate or not.
+
+###Copy
+The Book and Quill icon represents the Copy mode. Clicking an armor stand with the edit tool with this mode selected will copy the armor stand's pose, visibility, gravity, baseplate and (only in creative mode) equipment. It does not copy the armor stand's rotation. This copy will be stored in the selected Save Slot.
+
+###Paste
+The Written Book icon represents the Paste mode. Clicking an armor stand with the edit tool with this mode selected will paste stored pose, visibility, gravity, baseplate and (only in creative mode) equipment from the selected save slot to the armor stand. 
