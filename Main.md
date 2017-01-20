@@ -1,5 +1,3 @@
-# ArmorStandEditor Wiki
-
 ## Using ArmorStandEditor
 1. Hold the editing tool (flint by default) in your main hand.
 1. Left or right click away from an armor stand to open menu.
