@@ -5,4 +5,4 @@
 1. Left click the armor stand with the edit tool in hand to apply those options.
 1. Right click instead to edit in reverse!
 
-#[Watch the tutorial video here](https://youtu.be/8-kODSlNhtM)
+# [Watch the tutorial video here](https://youtu.be/8-kODSlNhtM)
